@@ -2,7 +2,7 @@ Welcome to the bot-enabled-services wiki!
 
 ![](images/bes-cartoon-02.png)
 
-I. Getting   Started
+1. Getting   Started
    A. Create  your  own  Facebook  Page
    B. Create  your  BES  account
    C. Link  your  Facebook  Page  to  BES  Platform D. Navigating  the  BES  Platform
