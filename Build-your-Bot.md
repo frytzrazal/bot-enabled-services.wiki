@@ -1,4 +1,13 @@
-## Lesson 1 – Setting up the _Greeting_ Text and the _Get Started_ Button
+<br>
+
+* [Lesson 1 – Setting up the _Greeting_ Text and the _Get Started_ Button](#lesson1)
+* [Lesson 2 – Setting up the _Persistent Menu_](#lesson2)
+* Lesson 3 – _Message Content_ Objects
+* Lesson 4 – _Message Template_ Objects
+
+<br>
+
+## <a id="lesson1"></a>Lesson 1 – Setting up the _Greeting_ Text and the _Get Started_ Button
 
 ### The _Greeting Text_ Object
 The Greeting text is used for communicating your bot’s functionality to your end-user, and is only shown the first time the user interacts with the Page on Messenger. If the greeting text is not set, the standard greeting set or the page description will be shown. The greeting text can also be personalized with the User’s name. See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/messenger-profile/greeting-text) for more details.
@@ -6,7 +15,7 @@ The Greeting text is used for communicating your bot’s functionality to your e
 #### Setting the Greeting Text
 1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to setup:
 
-2. Use the following sample code to setup the standard greeting text:
+2. Use the following Example code to setup the standard greeting text:
 
     ```xml
     <?xml version='1.0' encoding='UTF-8'?>
@@ -46,7 +55,6 @@ The Greeting text is used for communicating your bot’s functionality to your e
     | `locale` | The greeting text can be customized depending on the user locale. See complete list of supported locales. | Y |
     | `text` | The greeting text for the specific locale <br><br> `text` must be UTF-8 and has a 160 character limit. | Y |
 
----
 ### The *Get Started* Button Object
 The welcome screen normally includes a personalized message providing information of your bots capabilities, as well as the **Get Started** button. The **Get Started** button resolves the issue of users not knowing how to start a conversation with your bot. 
 
@@ -113,3 +121,125 @@ The welcome screen normally includes a personalized message providing informatio
 - The welcome screen is only shown the first time the user interacts with the Page on Messenger. 
 - Only admins, developers, and testers of the app can see it when the app is in development mode.
 - You must set a Get Started button if you also wish to use persistent menu.
+
+    | Field Name | Description | Required |
+    |--|--|--|
+    | `payload` | The text that will be sent to your Main Program to trigger the conversation with your user<br><br> `payload` is limited to 1000 characters | Y |
+
+<br>
+
+## <a id="lesson2"></a>Lesson 2 – Setting up the _Persistent Menu_
+
+### The _Persistent Menu_ Object
+
+The **Persistent Menu** allows end-users direct access to you bot’s top-level features and flow, this menu is constantly available at the lower part of the Messenger screen. A Persistent Menu can only be used when a **Get Started Button** is set up. 
+
+See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/messenger-profile/persistent-menu) for more details.
+
+#### Setting a _Persistent Menu_
+
+1. Login to your BES Platform account, and click the **Settings button** of the Chatbot you like to set up:
+
+2. Use the following Example code to setup a Persistent Menu:
+
+    ```xml
+    <?xml version = '1.0' encoding = 'UTF-8'?>
+    <settings>
+        <get_started>
+            <payload>Get Started</payload>
+        </get_started>
+        <greeting>
+            <locale>default</locale>
+            <text>Hello Bes! Welcome to your Chatbot creation tutorial!</text>
+        </greeting>
+        <greeting>
+            <locale>en_US </locale>
+            <text>Hello Bes! Welcome to your Chatbot creation tutorial!!</text>
+        </greeting>
+        <persistent_menu>
+            <locale>default</locale>
+            <composer_input_disabled>false</composer_input_disabled>
+            <call_to_actions>
+                <title>View Lessons</title>
+                <type>postback</type>
+                <payload>teachMe</payload>
+            </call_to_actions>
+            <call_to_actions>
+                <title>Contact Us</title>
+                <type>postback</type>
+                <payload>contactUs</payload>
+            </call_to_actions>
+        </persistent_menu>
+    </settings>
+    ```
+3.  Go to the **Rules** page of the Chatbot you would like to set up
+
+4. Use the following Example code to setup the **Persistent Menu > View Lessons** item bot behavior
+
+    ```xml
+    <?xml version='1.0' encoding='UTF-8'?>
+    <teachMe>
+        <bot>
+            <msg>What topic do you want to learn today, [[ firstname ]]?</msg>
+            <msg>
+                <attachment>
+                    <type>template </type>
+                    <payload>
+                        <template_type>list </template_type>
+                        <top_element_style>compact </top_element_style>
+                        <elements>
+                            <title>Lesson 1: Get Started Button and Greetings Text</title>
+                            <buttons>
+                                <type>postback</type>
+                                <title>Start now</title>
+                                <payload>startGetStartedButton</payload>
+                            </buttons>
+                        </elements>
+                        <elements>
+                            <title>Lesson 2: Persistent Menu</title>
+                            <buttons>
+                                <type>postback</type>
+                                <title>Start now</title>
+                                <payload>startPersistentMenu</payload>
+                            </buttons>
+                        </elements>
+                        <elements>
+                            <title>Lesson 3: Message Content Types</title>
+                            <buttons>
+                                <type>postback</type>
+                                <title>Start now</title>
+                                <payload>startMessageContentTypes</payload>
+                            </buttons>
+                        </elements>
+                        <buttons>
+                            <type>postback</type>
+                            <title>View More Lessons</title>
+                            <payload>viewMoreLessons</payload>
+                        </buttons>
+                    </payload>
+                </attachment>
+            </msg>
+            <quick_replies>
+                <title>Back </title>
+                <payload>Get Started</payload>
+            </quick_replies>
+            <quick_replies>
+                <title>Contact Us</title>
+                <payload>contactUs</payload>
+            </quick_replies>
+            <quick_replies>
+                <title>About BES</title>
+                <payload>aboutBES</payload>
+            </quick_replies>
+            <goto>start</goto>
+        </bot>
+    </teachMe>
+    ```
+
+#### Fields
+
+    | Field Name | Description | Required |
+    |--|--|--|
+    | `locale` | Only menus whose locale matches the user’s locale will Y be displayed. At least one menu item should have a locale value set to default as fall back if none matches the user’s locale.<br><br> See the list of supported locales. | Y |
+    | `composer_input_disabled` | This determines if users are allowed to interact with your bot via menus, buttons, postbacks, and webviews. | N<br>   Defaulted `false` to if not specified. |
+    | `call_to_actions` | The top-level menu items users are allowed to tap. | If `composer_input_disabled` field is set to `false` , this field must be populated. |
