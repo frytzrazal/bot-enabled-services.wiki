@@ -50,10 +50,12 @@ The Greeting text is used for communicating your bot’s functionality to your e
     </settings>
     ```
 
-    | Field Name | Description | Required |
-    |--|--|--|
-    | `locale` | The greeting text can be customized depending on the user locale. See complete list of supported locales. | Y |
-    | `text` | The greeting text for the specific locale <br><br> `text` must be UTF-8 and has a 160 character limit. | Y |
+#### Fields
+
+| Field Name | Description | Required |
+|--|--|--|
+| `locale` | The greeting text can be customized depending on the user locale. See complete list of supported locales. | Y |
+| `text` | The greeting text for the specific locale <br><br> `text` must be UTF-8 and has a 160 character limit. | Y |
 
 ### The *Get Started* Button Object
 The welcome screen normally includes a personalized message providing information of your bots capabilities, as well as the **Get Started** button. The **Get Started** button resolves the issue of users not knowing how to start a conversation with your bot. 
@@ -122,9 +124,11 @@ The welcome screen normally includes a personalized message providing informatio
 - Only admins, developers, and testers of the app can see it when the app is in development mode.
 - You must set a Get Started button if you also wish to use persistent menu.
 
-    | Field Name | Description | Required |
-    |--|--|--|
-    | `payload` | The text that will be sent to your Main Program to trigger the conversation with your user<br><br> `payload` is limited to 1000 characters | Y |
+#### Fields
+
+| Field Name | Description | Required |
+|--|--|--|
+| `payload` | The text that will be sent to your Main Program to trigger the conversation with your user<br><br> `payload` is limited to 1000 characters | Y |
 
 <br>
 
@@ -238,8 +242,8 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 #### Fields
 
-    | Field Name | Description | Required |
-    |--|--|--|
-    | `locale` | Only menus whose locale matches the user’s locale will Y be displayed. At least one menu item should have a locale value set to default as fall back if none matches the user’s locale.<br><br> See the list of supported locales. | Y |
-    | `composer_input_disabled` | This determines if users are allowed to interact with your bot via menus, buttons, postbacks, and webviews. | N<br>   Defaulted `false` to if not specified. |
-    | `call_to_actions` | The top-level menu items users are allowed to tap. | If `composer_input_disabled` field is set to `false` , this field must be populated. |
+| Field Name | Description | Required |
+|--|--|--|
+| `locale` | Only menus whose locale matches the user’s locale will Y be displayed. At least one menu item should have a locale value set to default as fall back if none matches the user’s locale.<br><br> See the list of supported locales. | Y |
+| `composer_input_disabled` | This determines if users are allowed to interact with your bot via menus, buttons, postbacks, and webviews. | N<br>   Defaulted `false` to if not specified. |
+| `call_to_actions` | The top-level menu items users are allowed to tap. | If `composer_input_disabled` field is set to `false` , this field must be populated. |
