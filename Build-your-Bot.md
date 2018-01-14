@@ -1,6 +1,6 @@
 <br>
 
-* [Lesson 1 – Setting up the _Greeting_ Text and the _Get Started_ Button](#lesson1)
+* [Lesson 1 – Setting up the _Greeting Text_ and the _Get Started Button_](#lesson1)
 * [Lesson 2 – Setting up the _Persistent Menu_](#lesson2)
 * Lesson 3 – _Message Content_ Objects
 * Lesson 4 – _Message Template_ Objects
