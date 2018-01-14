@@ -7,15 +7,15 @@
 
 <br>
 
-## <a id="lesson1"></a>Lesson 1 – Setting up the _Greeting_ Text and the _Get Started_ Button
+## <a id="lesson1"></a>Lesson 1 – Setting up the _Greeting Text_ and the _Get Started Button_
 
 ### The _Greeting Text_ Object
-The Greeting text is used for communicating your bot’s functionality to your end-user, and is only shown the first time the user interacts with the Page on Messenger. If the greeting text is not set, the standard greeting set or the page description will be shown. The greeting text can also be personalized with the User’s name. See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/messenger-profile/greeting-text) for more details.
+The **Greeting Text** is used for communicating your bot’s functionality to your end-user, and is only shown the first time the user interacts with the Page on Messenger. If the greeting text is not set, the standard greeting set or the page description will be shown. The greeting text can also be personalized with the User’s name. See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/messenger-profile/greeting-text) for more details.
 
 #### Setting the Greeting Text
 1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to setup:
 
-2. Use the following Example code to setup the standard greeting text:
+2. Use the following example code to setup the standard _Greeting Text_:
 
     ```xml
     <?xml version='1.0' encoding='UTF-8'?>
@@ -31,10 +31,10 @@ The Greeting text is used for communicating your bot’s functionality to your e
     </settings>
     ```
 
-3. The greeting text can be personalized using the person's name by using the following strings:  
+3. The _Greeting Text_ can be personalized using the person's name by using the following strings:  
 `[[firstname]]`, `[[lastname]]`, `[[fullname]]`
 
-    Example code using a personalized greeting text
+    Example code using a personalized _Greeting Text_
 
     ```xml
     <?xml version='1.0' encoding='UTF-8'?>
@@ -54,65 +54,66 @@ The Greeting text is used for communicating your bot’s functionality to your e
 
 | Field Name | Description | Required |
 |--|--|--|
-| `locale` | The greeting text can be customized depending on the user locale. See complete list of supported locales. | Y |
-| `text` | The greeting text for the specific locale <br><br> `text` must be UTF-8 and has a 160 character limit. | Y |
+| `locale` | The _Greeting Text_ can be customized depending on the user locale. See complete list of supported locales. | Y |
+| `text` | The _Greeting Text_ for the specific locale <br><br> `text` must be UTF-8 and has a 160 character limit. | Y |
 
-### The *Get Started* Button Object
-The welcome screen normally includes a personalized message providing information of your bots capabilities, as well as the **Get Started** button. The **Get Started** button resolves the issue of users not knowing how to start a conversation with your bot. 
+### The _Get Started Button_ Object
+The welcome screen normally includes a personalized message providing information of your bots capabilities, as well as the Get Started button. The **Get Started** button resolves the issue of users not knowing how to start a conversation with your bot. 
 
-#### Setting a Get Started Button
+#### Setting a _Get Started Button_
 
-1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to setup:
+1. Login to your BES Platform account, and click the **Settings** button of the chatbot you like to setup:
 
-2. Use the following Example code to setup **Get Started** button
+2. Use the following Example code to setup _Get Started_ button
 
     ```xml
     <?xml version = '1.0' encoding = 'UTF-8'?>
     <settings>
         <get_started>
-            <payload>Get  Started </payload>
+            <payload>Get Started</payload>
         </get_started>
     </settings>
     ```
 
 3. Go to the **Rules** page of the Chatbot you would like to setup:
 
-4. Use the following Example code to setup the **Get Started** bot behavior
+4. Use the following Example code to setup the Get Started bot behavior
 
     ```xml
-    <?xml   version = '1.0'    encoding = 'UTF-8' ?>
+    <?xml version='1.0' encoding='UTF-8'?>
     <rules>
         <start>
             <bot>
                 <msg>
                     <attachment>
-                        <type>template </type>
+                        <type>template</type>
                         <payload>
-                            <template_type>generic </template_type>
+                            <template_type>generic</template_type>
                             <elements>
-                                <title>Hey,   [[firstname]]!   Welcome   to   your   BES   Platform Tutorial. </title>
-                                <subtitle>We'll   show   you   how   easy   it   is   to   design,   build, and   deploy   your   chatbot! </subtitle>
-                                <image_url>http://i.imgur.com/o5F5Uq1.png </image_url>
+                                <title>Hey, [[firstname]]! Welcome to your BES Platform Tutorial.</title>
+                                <subtitle>We'll show you how easy it is to design, build, and deploy your chatbot!</subtitle>
+                                <image_url>http://i.imgur.com/o5F5Uq1.png</image_url>
                                 <buttons>
-                                    <type>POSTBACK </type>
-                                    <title>Teach   Me! </title>
-                                    <payload>teachMe </payload>
-                                </buttons>Bot   Enabled   Services   -   User   Guide</elements>
+                                    <type>POSTBACK</type>
+                                    <title>Teach Me!</title>
+                                    <payload>teachMe</payload>
+                                </buttons>
+                            </elements>
                         </payload>
                     </attachment>
                 </msg>
                 <quick_replies>
-                    <title>About   BES </title>
-                    <payload>aboutBES </payload>
+                    <title>About BES</title>
+                    <payload>aboutBES</payload>
                 </quick_replies>
                 <quick_replies>
-                    <title>Contact   Us </title>
-                    <payload>contactUs </payload>
+                    <title>Contact Us</title>
+                    <payload>contactUs</payload>
                 </quick_replies>
             </bot>
             <human>
-                <msg>Get   Started </msg>
-                <goto>start </goto>
+                <msg>Get Started</msg>
+                <goto>start</goto>
             </human>
         </start>
     </rules>
@@ -247,3 +248,73 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 | `locale` | Only menus whose locale matches the user’s locale will Y be displayed. At least one menu item should have a locale value set to default as fall back if none matches the user’s locale.<br><br> See the list of supported locales. | Y |
 | `composer_input_disabled` | This determines if users are allowed to interact with your bot via menus, buttons, postbacks, and webviews. | N<br>   Defaulted `false` to if not specified. |
 | `call_to_actions` | The top-level menu items users are allowed to tap. | If `composer_input_disabled` field is set to `false` , this field must be populated. |
+
+### _Persistent Menu Object_ with _Sub-menu_
+
+The Persistent Menu is limited to having only up to 3 top-level items. You may create sub-menus by setting the `call_to_actions` type to `nested`. Sub-menus are allowed to have up to 5 items. You are allowed up to 3 hierarchical levels of menus.
+
+#### Setting a _Persistent Menu_ with _Sub-menu_
+
+1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to set up:
+
+2. Use the following Example code to setup a **Persistent Menu**
+
+    ```xml
+    <?xml version='1.0' encoding='UTF-8'?>
+    <settings>
+        <get_started>
+            <payload>Get Started</payload>
+        </get_started>
+        <greeting>
+            <locale>default</locale>
+            <text>Hello Bes! Welcome to your Chatbot creation tutorial!</text>
+        </greeting>
+        <greeting>
+            <locale>en_US </locale>
+            <text>Hello Bes! Welcome to your Chatbot creation tutorial!!</text>
+        </greeting>
+        <persistent_menu>
+            <locale>default </locale>
+            <composer_input_disabled>false </composer_input_disabled>
+            <call_to_actions>
+                <title>View Lessons </title>
+                <type>postback </type>
+                <payload>teachMe </payload>
+            </call_to_actions>
+            <call_to_actions>
+                <title>Contact Us </title>
+                <type>postback </type>
+                <payload>contactUs </payload>
+            </call_to_actions>
+            <call_to_actions>
+                <title>Others </title>
+                <type>nested </type>
+                <call_to_actions>
+                    <title>Restart Chatbot </title>
+                    <type>postback </type>
+                    <payload>Get Started </payload>
+                </call_to_actions>
+                <call_to_actions>
+                    <title>Powered by BES </title>
+                    <type>postback </type>
+                    <payload>aboutBES </payload>
+                </call_to_actions>
+            </call_to_actions>
+        </persistent_menu>
+    </settings>
+    ```
+
+3. Go to the **Rules** page of the Chatbot you would like to set up
+
+4. Use the following Example code to setup the **Persistent Menu > Others > Powered by BES** bot behavior
+
+#### Fields
+
+| Field Name | Description | Required |
+|--|--|--|
+| `type` | Valid values are `web_url`, `postback`, or `nested` | Y |
+| `title` | Button title displayed on the menu. | Y |
+| `url` | Refers to the url opened in a mobile browser if a `web_url` button is tapped | Y, if type is `web_url` |
+| `payload` | Refers to the data sent back to the bot via webhook if a `postback` button is tapped. | Y, if type is `postback` |
+| `call_to_actions` | The list of nested menu items that are available for the user in the expanded menu level | Y, if type is `nested` |
+
