@@ -2,7 +2,7 @@
 
 * [Lesson 1 – Setting up the _Greeting Text_ and the _Get Started Button_](#lesson1)
 * [Lesson 2 – Setting up the _Persistent Menu_](#lesson2)
-* Lesson 3 – _Message Content_ Objects
+* [Lesson 3 – _Message Content_ Objects](#lesson3)
 * Lesson 4 – _Message Template_ Objects
 
 <br>
@@ -246,8 +246,8 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 | Field Name | Description | Required |
 |--|--|--|
 | `locale` | Only menus whose locale matches the user’s locale will Y be displayed. At least one menu item should have a locale value set to default as fall back if none matches the user’s locale.<br><br> See the list of supported locales. | Y |
-| `composer_input_disabled` | This determines if users are allowed to interact with your bot via menus, buttons, postbacks, and webviews. | N<br>   Defaulted `false` to if not specified. |
-| `call_to_actions` | The top-level menu items users are allowed to tap. | If `composer_input_disabled` field is set to `false` , this field must be populated. |
+| `composer_input_disabled` | This determines if users are allowed to interact with your bot via menus, buttons, postbacks, and webviews. | N<br>Defaulted to `false` if not specified. |
+| `call_to_actions` | The top-level menu items users are allowed to tap. | If `composer_input_disabled` field is set to `false`, this field must be populated. |
 
 ### _Persistent Menu Object_ with _Sub-menu_
 
@@ -318,3 +318,53 @@ The Persistent Menu is limited to having only up to 3 top-level items. You may c
 | `payload` | Refers to the data sent back to the bot via webhook if a `postback` button is tapped. | Y, if type is `postback` |
 | `call_to_actions` | The list of nested menu items that are available for the user in the expanded menu level | Y, if type is `nested` |
 
+## <a id="lesson3"></a>Lesson 3 – Message Content Objects
+
+There are multiple unstructured content types that your bot can use to interact with your
+users.
+
+### The _Text Object_
+
+The **Text Object** allows you to send plain text messages to your users and is limited to only **640
+characters**.
+
+See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/send-api-reference/text-message) for more details.
+
+#### Setting up a _Text Object_
+
+ - Go to the **Rules** page of the chatbot you would like to set up
+
+ - Use the following example code to set up the _Text Object_ item bot behavior
+
+    ```xml
+    <viewExampleText>
+        <bot>
+            <msg>This is your example text!</msg>
+            <msg>One message text corresponds to one message bubble...</msg>
+            <msg>You can choose to have multiple message text as you need...</msg>
+            <msg>Or you can choose to have multiple lines in one message text...
+    next line...
+    next line...
+    </msg>
+            <quick_replies>
+                <title>Back</title>
+                <payload>startMessageContentTypes</payload>
+            </quick_replies>
+            <quick_replies>
+                <title>Contact Us</title>
+                <payload>contactUs</payload>
+            </quick_replies>
+            <goto>start</goto>
+        </bot>
+    </viewExampleText>
+    ```
+#### Reminders
+
+- Text must be **UTF-8**
+- You cannot use a text object and an attachment object together. Please see [Send API Reference](https://developers.facebook.com/docs/messenger-platform/send-api-reference#message) document.
+
+#### Fields
+
+| Field Name | Description | Required |
+|--|--|--|
+| `msg` | Message text | Y |
