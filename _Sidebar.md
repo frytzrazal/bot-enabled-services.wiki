@@ -1,4 +1,5 @@
 * [[Getting Started|Getting Started]]
 * [[Build your Bot|Build your Bot]]
     * [[Lesson 1 – Setting up the Greeting Text and the Get Started Button|Lesson 1 – Setting up the Greeting Text and the Get Started Button]]
+    * [[Lesson 2 – Setting up the Persistent Menu|Lesson 2 – Setting up the Persistent Menu]]
 * [[Appendix: XML Tag Definitions|Appendix: XML Tag Definitions]]
