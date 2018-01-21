@@ -321,6 +321,8 @@ The Persistent Menu is limited to having only up to 3 top-level items. You may c
 | `payload` | Refers to the data sent back to the bot via webhook if a `postback` button is tapped. | Y, if type is `postback` |
 | `call_to_actions` | The list of nested menu items that are available for the user in the expanded menu level | Y, if type is `nested` |
 
+<br>
+
 ## <a id="lesson3"></a>Lesson 3 – Message Content Objects
 
 There are multiple unstructured content types that your bot can use to interact with your
