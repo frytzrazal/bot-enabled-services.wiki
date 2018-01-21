@@ -1,4 +1,12 @@
-## Create your own Facebook Page
+<br>
+
+* [Create your own Facebook Page](#start1)
+* [Create your BES account](#start2)
+* [Link your Facebook Page to BES platform](#start3)
+
+<br>
+
+## <a id="start1"></a>Create your own Facebook Page
 
 To create you own Facebook Page, follow the official guide from Facebook [here](https://web.facebook.com/business/learn/set-up-facebook-page?_rdc=1&_rdr).
 
@@ -8,13 +16,13 @@ To create you own Facebook Page, follow the official guide from Facebook [here](
 
 [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/3.png]]
 
-## Create your BES account
+## <a id="start2"></a>Create your BES account
 
 Login to [https://beschatbot.com/login](https://beschatbot.com/login) using your Facebook account to create your BES account.
 
 [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/4.png]]
 
-## Link your Facebook Page to BES platform
+## <a id="start3"></a>Link your Facebook Page to BES platform
 
 After Completing the sign-up process for your BES account, login to your BES account and click fetch your Facebook Pages. 
 
