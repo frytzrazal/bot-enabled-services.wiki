@@ -1,7 +1,7 @@
 To start building your own Bot, follow the lessons below:
 
-* [Lesson 1 – Setting up the _Greeting Text_ and the _Get Started Button_](#lesson1)
-* [Lesson 2 – Setting up the _Persistent Menu_](#lesson2)
-* [Lesson 3 – _Message Content_ Objects](#lesson3)
-* [Lesson 4 – _Message Template_ Objects](#lesson4)
-* [Lesson 5 – Other Features of BES Platform](#lesson5)
+* [[Lesson 1 – Setting up the Greeting Text and the Get Started Button|Lesson 1 – Setting up the Greeting Text and the Get Started Button]]
+* [[Lesson 2 – Setting up the Persistent Menu|Lesson 2 – Setting up the Persistent Menu]]
+* [[Lesson 3 – Message Content Objects|Lesson 3 – Message Content Objects]]
+* [[Lesson 4 – Message Template Objects|Lesson 4 – Message Template Objects]]
+* [[Lesson 5 – Other Features of BES Platform|Lesson 5 – Other Features of BES Platform]]
