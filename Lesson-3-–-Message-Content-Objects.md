@@ -1,12 +1,12 @@
 There are multiple unstructured content types that your bot can use to interact with your users.
 
-### The _Text Object_
+## The _Text Object_
 
 The **Text Object** allows you to send plain text messages to your users and is limited to only **640 characters**.
 
 See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/send-api-reference/text-message) for more details.
 
-#### Setting up a _Text Object_
+### Setting up a _Text Object_
 
  - Go to the **Rules** page of the chatbot you would like to set up
 
@@ -34,22 +34,22 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
         </bot>
     </viewExampleText>
     ```
-#### Reminders
+### Reminders
 
 - Text must be **UTF-8**
 - You cannot use a text object and an attachment object together. Please see [Send API Reference](https://developers.facebook.com/docs/messenger-platform/send-api-reference#message) document.
 
-#### Fields
+### Fields
 
 | Field Name | Description | Required |
 |--|--|--|
 | `msg` | Message text | Y |
 
-### Audio Attachment
+## Audio Attachment
 
 The **Audio Attachment** allows you to send audio messages to your users via uploads or a URL. See the [Official FB documentation](https://developers.facebook.com/docs/messenger-platform/send-api-reference/audio-attachment) for more details.
 
-#### Setting up an _Audio Attachment_
+### Setting up an _Audio Attachment_
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
@@ -82,7 +82,7 @@ The **Audio Attachment** allows you to send audio messages to your users via upl
     </viewExampleAudio>
     ```
 
-#### Fields
+### Fields
 
 | Field Name | Description | Required |
 |--|--|--|
@@ -91,7 +91,7 @@ The **Audio Attachment** allows you to send audio messages to your users via upl
 | `url` | URL of the audio file that is returned by the `payload` | Y |
 
 
-###  Image Attachment
+##  Image Attachment
 
 The **Image Attachment** allows you to send images to your users via uploads or a URL. The following image formats are supported:
 - jpg
@@ -100,7 +100,7 @@ The **Image Attachment** allows you to send images to your users via uploads or 
 
 See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/send-api-reference/image-attachment) for more details.
 
-#### Setting up an _Image Attachment_
+### Setting up an _Image Attachment_
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
@@ -140,13 +140,13 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 | `url` | URL of the image file that is returned by the `payload` | Y |
 
 
-### Video Attachment
+## Video Attachment
 
 The **Video Attachment** allows you to send videos your users via uploads or a URL.
 
 See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/send-api-reference/video-attachment) for more details.
 
-#### Setting up a _Video Attachment_
+### Setting up a _Video Attachment_
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
@@ -185,13 +185,13 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 | `payload` | Refers to the data sent back to the bot | Y |
 | `url` | URL of the image file that is returned by the `payload` | Y |
 
-### File Attachment
+## File Attachment
 
 The **File Attachment** allows you to send files your users via uploads or a URL.
 
 See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/send-api-reference/file-attachment) for more details.
 
-#### Setting up a _File Attachment_
+### Setting up a _File Attachment_
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
