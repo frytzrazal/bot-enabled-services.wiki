@@ -1,15 +1,3 @@
-<br>
-
-#### Lessons under _Build Your Bot_:
-
-* Lesson 1 – Setting up the _Greeting Text_ and the _Get Started Button_
-* [Lesson 2 – Setting up the _Persistent Menu_](#lesson2)
-* [Lesson 3 – _Message Content_ Objects](#lesson3)
-* [Lesson 4 – _Message Template_ Objects](#lesson4)
-* [Lesson 5 – Other Features of BES Platform](#lesson5)
-
-<br>
-
 ## The _Greeting Text_ Object
 The **Greeting Text** is used for communicating your bot’s functionality to your end-user, and is only shown the first time the user interacts with the Page on Messenger. If the greeting text is not set, the standard greeting set or the page description will be shown. The greeting text can also be personalized with the User’s name. 
 
