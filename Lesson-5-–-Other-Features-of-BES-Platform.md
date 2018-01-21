@@ -6,6 +6,8 @@ You may personalize the messages sent by your bot to users by including their **
 
 1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to set up
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/42.png]]
+
 2. Use the following Example code to setup the standard greeting text with _User Profile Information_
 
     ```xml
@@ -22,6 +24,8 @@ You may personalize the messages sent by your bot to users by including their **
     </settings>
     ```
 3. Go to the **Rules** page of the Chatbot you would like to set up
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/43.png]]
 
 4. Use the following example code to setup the bot behavior with _User Profile Information_
 
@@ -61,6 +65,9 @@ You may personalize the messages sent by your bot to users by including their **
     </viewExampleProfileInfoPlaceholders>
     ```
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/44.png]]
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/45.png]]
+
 ## Automatically turn on/off your chatbot `<boton><botoff>`
 
 In situations where you what to hand over the controls to Admin users, you can set up rules to trigger the **bot sleep mode**. You can wake up the bot by clicking the bot icon on the Chat Sessions page of the BES platform.
@@ -68,6 +75,8 @@ In situations where you what to hand over the controls to Admin users, you can s
 ### Enable/Disable your Chatbot
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/46.png]]
 
 2. Use the following example code to setup the bot behavior with sleep/wake mode
 
@@ -81,6 +90,8 @@ In situations where you what to hand over the controls to Admin users, you can s
     </viewExampleChatbotAutoSleepMode>
     ```
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/47.png]]
+
 ## Send notifications from your chatbot `<notif>`
 
 You can also set rules as to when a session should notify Admin users.
@@ -88,6 +99,8 @@ You can also set rules as to when a session should notify Admin users.
 ### Chat Session Notification
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/48.png]]
 
 2. Use the following example code to setup the bot behavior with _Session Notification_
 
@@ -108,6 +121,8 @@ You can also set rules as to when a session should notify Admin users.
     </notifyAdmin>
     ```
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/49.png]]
+
 ## Send e-mail from your chatbot `<email>`
 
 You can also set up rules to allow your bot to hand-off communication with the user to Admin, i.e. User requests to talk to someone directly instead of talking to a chatbot. In these situations, a user notification is triggered on the dashboard page of the platform as well as sending a separate email to the Admin of the Facebook page.
@@ -115,6 +130,8 @@ You can also set up rules to allow your bot to hand-off communication with the u
 ### Email Notification
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/50.png]]
 
 2. Use the following example code to setup the bot behavior with _Email Notification_
 
@@ -148,3 +165,7 @@ You can also set up rules to allow your bot to hand-off communication with the u
         </bot>
     </Notification>
     ```
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/51.png]]
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/52.png]]
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/53.png]]
