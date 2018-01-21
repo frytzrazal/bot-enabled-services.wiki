@@ -1,4 +1,4 @@
-<br>
+To start building your own Bot, follow the lessons below:
 
 * [Lesson 1 – Setting up the _Greeting Text_ and the _Get Started Button_](#lesson1)
 * [Lesson 2 – Setting up the _Persistent Menu_](#lesson2)
