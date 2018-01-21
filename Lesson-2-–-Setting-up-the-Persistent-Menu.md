@@ -8,7 +8,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Login to your BES Platform account, and click the **Settings button** of the Chatbot you like to set up:
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/14.png]]
+    [[/images/screenshots/14.png]]
 
 2. Use the following Example code to setup a Persistent Menu:
 
@@ -44,7 +44,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     ```
 3.  Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/15.png]]
+    [[/images/screenshots/15.png]]
 
 4. Use the following Example code to setup the **Persistent Menu > View Lessons** item bot behavior
 
@@ -108,8 +108,8 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </teachMe>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/16.png]]
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/17.png]]
+    [[/images/screenshots/16.png]]
+    [[/images/screenshots/17.png]]
 
 ### Fields
 
@@ -127,7 +127,7 @@ The Persistent Menu is limited to having only up to 3 top-level items. You may c
 
 1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to set up:
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/18.png]]
+    [[/images/screenshots/18.png]]
 
 2. Use the following Example code to setup a **Persistent Menu**
 
@@ -178,7 +178,7 @@ The Persistent Menu is limited to having only up to 3 top-level items. You may c
 
 3. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/19.png]]
+    [[/images/screenshots/19.png]]
 
 4. Use the following Example code to setup the **Persistent Menu > Others > Powered by BES** bot behavior
 
@@ -198,9 +198,9 @@ The Persistent Menu is limited to having only up to 3 top-level items. You may c
     </aboutBES>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/20.png]]
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/21.png]]
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/22.png]]
+    [[/images/screenshots/20.png]]
+    [[/images/screenshots/21.png]]
+    [[/images/screenshots/22.png]]
 
 ### Fields
 

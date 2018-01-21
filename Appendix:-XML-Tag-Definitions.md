@@ -9,7 +9,7 @@
 | `<goto>` | | Attribute | | No |
 | `<title>` | | Attribute | | No |
 | `<payload>` | | Attribute | | No |
-| `<quick_replies>` | Quick Replies provide a way to present buttons to the user in response to a message. | Object | Quick Replies appear prominently above the composer, with the keyboard less prominent.<br><br> When a quick reply is tapped, the message is sent in the conversation with developer-defined metadata in the callback.<br><br> After the user taps one, they are dismissed, which prevents the scenario where users could tap on buttons attached to old messages in a conversation.<br><br> Quick Replies contain text and an optional image.<br><br> [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/54.png]]<br><br> You can also use Quick Replies to prompt a person for their location.<br><br> [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/55.png]]| No |
+| `<quick_replies>` | Quick Replies provide a way to present buttons to the user in response to a message. | Object | Quick Replies appear prominently above the composer, with the keyboard less prominent.<br><br> When a quick reply is tapped, the message is sent in the conversation with developer-defined metadata in the callback.<br><br> After the user taps one, they are dismissed, which prevents the scenario where users could tap on buttons attached to old messages in a conversation.<br><br> Quick Replies contain text and an optional image.<br><br> [[/images/screenshots/54.png]]<br><br> You can also use Quick Replies to prompt a person for their location.<br><br> [[/images/screenshots/55.png]]| No |
 | `<title>` | | Attribute | | No |
 | `<subtitle>` | | Attribute | | No |
 | `<type>` | | Attribute | | No |

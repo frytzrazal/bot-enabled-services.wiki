@@ -10,7 +10,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/33.png]]
+    [[/images/screenshots/33.png]]
 
 2. Use the following example code to set up the _Button Template_ item bot behavior
 
@@ -64,7 +64,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </viewExampleButtonTemplate>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/34.png]]
+    [[/images/screenshots/34.png]]
 
 ### Fields
 
@@ -90,7 +90,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/35.png]]
+    [[/images/screenshots/35.png]]
 
 2. Use the following example code to set up the _Generic Template_ item bot behavior
 
@@ -152,8 +152,8 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </viewExampleGenericTemplate>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/36.png]]
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/37.png]]
+    [[/images/screenshots/36.png]]
+    [[/images/screenshots/37.png]]
 
 ### Fields
 
@@ -173,7 +173,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/38.png]]
+    [[/images/screenshots/38.png]]
 
 2. Use the following example code to set up the _List Template_ item bot behavior
 
@@ -236,7 +236,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </viewExampleListTemplate>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/39.png]]
+    [[/images/screenshots/39.png]]
 
 ### Fields
 
@@ -257,7 +257,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/40.png]]
+    [[/images/screenshots/40.png]]
 
 2. Use the following example code to set up the _Quick Reply Object_ item bot behavior
 
@@ -276,7 +276,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </quick_replies>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/41.png]]
+    [[/images/screenshots/41.png]]
 
 ### Fields
 

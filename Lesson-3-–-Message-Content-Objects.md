@@ -10,7 +10,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/23.png]]
+    [[/images/screenshots/23.png]]
 
 2. Use the following example code to set up the _Text Object_ item bot behavior
 
@@ -37,7 +37,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </viewExampleText>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/24.png]]
+    [[/images/screenshots/24.png]]
 
 ### Reminders
 
@@ -58,7 +58,7 @@ The **Audio Attachment** allows you to send audio messages to your users via upl
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/25.png]]
+    [[/images/screenshots/25.png]]
 
 2. Use the following Example code to set up the _Audio Attachment_ item bot behavior
 
@@ -89,7 +89,7 @@ The **Audio Attachment** allows you to send audio messages to your users via upl
     </viewExampleAudio>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/26.png]]
+    [[/images/screenshots/26.png]]
 
 ### Fields
 
@@ -113,7 +113,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/27.png]]
+    [[/images/screenshots/27.png]]
 
 2. Use the following example code to set up the _Image Attachment_ item bot behavior
 
@@ -144,7 +144,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </viewExampleImage>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/28.png]]
+    [[/images/screenshots/28.png]]
 
 | Field Name | Description | Required |
 |--|--|--|
@@ -163,7 +163,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/29.png]]
+    [[/images/screenshots/29.png]]
 
 2. Use the following Example code to set up the _Video Attachment_ item bot behavior
 
@@ -194,7 +194,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </viewExampleVideo>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/30.png]]
+    [[/images/screenshots/30.png]]
 
 | Field Name | Description | Required |
 |--|--|--|
@@ -212,7 +212,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Go to the **Rules** page of the Chatbot you would like to set up
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/31.png]]
+    [[/images/screenshots/31.png]]
 
 2. Use the following example code to set up the _File Attachment_ item bot behavior
 
@@ -242,7 +242,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </viewExampleFile>
     ```
 
-    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/32.png]]
+    [[/images/screenshots/32.png]]
 
 | Field Name | Description | Required |
 |--|--|--|
