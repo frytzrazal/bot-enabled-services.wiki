@@ -1,4 +1,4 @@
-<br>
+#### Here are the things you need to do to get started:
 
 * [Create your own Facebook Page](#start1)
 * [Create your BES account](#start2)
