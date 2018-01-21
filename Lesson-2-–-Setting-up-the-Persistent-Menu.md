@@ -8,6 +8,8 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 
 1. Login to your BES Platform account, and click the **Settings button** of the Chatbot you like to set up:
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/14.png]]
+
 2. Use the following Example code to setup a Persistent Menu:
 
     ```xml
@@ -41,6 +43,8 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </settings>
     ```
 3.  Go to the **Rules** page of the Chatbot you would like to set up
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/15.png]]
 
 4. Use the following Example code to setup the **Persistent Menu > View Lessons** item bot behavior
 
@@ -104,6 +108,9 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
     </teachMe>
     ```
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/16.png]]
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/17.png]]
+
 ### Fields
 
 | Field Name | Description | Required |
@@ -119,6 +126,8 @@ The Persistent Menu is limited to having only up to 3 top-level items. You may c
 ### Setting a _Persistent Menu_ with _Sub-menu_
 
 1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to set up:
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/18.png]]
 
 2. Use the following Example code to setup a **Persistent Menu**
 
@@ -169,7 +178,29 @@ The Persistent Menu is limited to having only up to 3 top-level items. You may c
 
 3. Go to the **Rules** page of the Chatbot you would like to set up
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/19.png]]
+
 4. Use the following Example code to setup the **Persistent Menu > Others > Powered by BES** bot behavior
+
+    ```xml
+    <aboutBES>
+        <bot>
+            <msg>We want to provide SMEs in the Philippines the ability to integrate
+    chatbots in their businesses.
+    We believe in the benefits of chatbots and their capability to automate
+    business processes and strengthen customer connections for every Filipinos!</msg>
+            <quick_replies>
+                <title>Get Started</title>
+                <payload>Get Started</payload>
+            </quick_replies>
+            <goto>start</goto>
+        </bot>
+    </aboutBES>
+    ```
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/20.png]]
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/21.png]]
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/22.png]]
 
 ### Fields
 
