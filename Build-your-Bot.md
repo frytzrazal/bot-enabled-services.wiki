@@ -11,7 +11,9 @@
 ## <a id="lesson1"></a>Lesson 1 – Setting up the _Greeting Text_ and the _Get Started Button_
 
 ### The _Greeting Text_ Object
-The **Greeting Text** is used for communicating your bot’s functionality to your end-user, and is only shown the first time the user interacts with the Page on Messenger. If the greeting text is not set, the standard greeting set or the page description will be shown. The greeting text can also be personalized with the User’s name. See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/messenger-profile/greeting-text) for more details.
+The **Greeting Text** is used for communicating your bot’s functionality to your end-user, and is only shown the first time the user interacts with the Page on Messenger. If the greeting text is not set, the standard greeting set or the page description will be shown. The greeting text can also be personalized with the User’s name. 
+
+See the [official FB documentation](https://developers.facebook.com/docs/messenger-platform/messenger-profile/greeting-text) for more details.
 
 #### Setting the Greeting Text
 1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to setup:
