@@ -18,6 +18,8 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
 #### Setting the Greeting Text
 1. Login to your BES Platform account, and click the **Settings** button of the Chatbot you like to setup:
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/8.png]]
+
 2. Use the following example code to setup the standard _Greeting Text_:
 
     ```xml
@@ -33,6 +35,7 @@ See the [official FB documentation](https://developers.facebook.com/docs/messeng
         </greeting>
     </settings>
     ```
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/9.png]]
 
 3. The _Greeting Text_ can be personalized using the person's name by using the following strings:  
 `[[firstname]]`, `[[lastname]]`, `[[fullname]]`
@@ -67,6 +70,8 @@ The welcome screen normally includes a personalized message providing informatio
 
 1. Login to your BES Platform account, and click the **Settings** button of the chatbot you like to setup:
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/10.png]]
+
 2. Use the following Example code to setup _Get Started_ button
 
     ```xml
@@ -79,6 +84,8 @@ The welcome screen normally includes a personalized message providing informatio
     ```
 
 3. Go to the **Rules** page of the Chatbot you would like to setup:
+
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/11.png]]
 
 4. Use the following Example code to setup the Get Started bot behavior
 
@@ -122,11 +129,14 @@ The welcome screen normally includes a personalized message providing informatio
     </rules>
     ```
 
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/12.png]]
+    [[https://github.com/frytzrazal/bot-enabled-services/blob/master/images/screenshots/13.png]]
+
 #### Reminders
 
-- The welcome screen is only shown the first time the user interacts with the Page on Messenger. 
-- Only admins, developers, and testers of the app can see it when the app is in development mode.
-- You must set a Get Started button if you also wish to use persistent menu.
+- The welcome screen is only shown **the first time** the user interacts with the Page on Messenger. 
+- Only admins, developers, and testers of the app can see it when the app is in **development mode**.
+- You must set a Get Started button if you also wish to use [persistent menu](https://developers.facebook.com/docs/messenger-platform/reference/messenger-profile-api/persistent-menu).
 
 #### Fields
 
